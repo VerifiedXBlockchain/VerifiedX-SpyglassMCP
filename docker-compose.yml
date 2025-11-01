@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  verifiedx-mcp-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: verifiedx-mcp-server
+    restart: unless-stopped
+    environment:
+      - VERIFIEDX_NETWORK=${VERIFIEDX_NETWORK:-mainnet}
+      - VERIFIEDX_API_TOKEN=${VERIFIEDX_API_TOKEN:-}
+    stdin_open: true
+    tty: true
+    # For development: mount source code
+    # volumes:
+    #   - ./src:/app/src
+    #   - ./build:/app/build

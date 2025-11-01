@@ -1,0 +1,37 @@
+{
+  "name": "verifiedx-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for VerifiedX blockchain API integration",
+  "type": "module",
+  "main": "./build/index.js",
+  "bin": {
+    "verifiedx-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "verifiedx",
+    "blockchain",
+    "api",
+    "model-context-protocol"
+  ],
+  "author": "VerifiedX",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:VerifiedXBlockchain/VerifiedX-SpyglassMCP.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
