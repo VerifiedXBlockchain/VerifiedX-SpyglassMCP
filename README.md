@@ -1,4 +1,4 @@
-# VerifiedX MCP Server
+# VerifiedX Spyglass MCP Server
 
 A Model Context Protocol (MCP) server providing seamless access to the VerifiedX blockchain API. This server enables Claude and other MCP clients to interact with blockchain data including addresses, transactions, blocks, NFTs, and fungible tokens.
 
